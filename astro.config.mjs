@@ -1,6 +1,7 @@
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
+import { places, placePath } from './src/data/place-guide';
 import { TOPICS } from './src/data/topics';
 
 const configuredSite = process.env.SITE_URL?.trim();
@@ -13,6 +14,7 @@ const pairs = [
   ['/privacidad/', '/en/privacy/'],
   ['/terminos/', '/en/terms/'],
   ...topicPairs,
+  ...places.map(p => [placePath(p,'es'), placePath(p,'en')]),
 ];
 
 export default defineConfig({

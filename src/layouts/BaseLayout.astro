@@ -8,12 +8,13 @@ interface Props {
   title: string;
   description: string;
   alternateHref: string;
-  alternateLang: string;
+  alternateLang?: string;
+  keywords?: string;
   pagePath?: string;
   showConsent?: boolean;
 }
 
-const { lang, htmlLang, siteName = 'Cartagena Walls Visitor Guide', title, description, alternateHref, pagePath = Astro.url.pathname, showConsent = !['/privacidad/', '/terminos/', '/cookies/', '/en/privacy/', '/en/terms/', '/en/cookies/'].includes(Astro.url.pathname) } = Astro.props;
+const { lang, htmlLang, keywords, siteName = 'Cartagena Walls Visitor Guide', title, description, alternateHref, pagePath = Astro.url.pathname, showConsent = !['/privacidad/', '/terminos/', '/cookies/', '/en/privacy/', '/en/terms/', '/en/cookies/'].includes(Astro.url.pathname) } = Astro.props;
 const canonical = Astro.site ? new URL(pagePath, Astro.site).href : pagePath;
 const absUrl = (p: string) => (Astro.site ? new URL(p, Astro.site).href : p);
 const xDefaultHref = absUrl(lang === 'es' ? pagePath : alternateHref);
@@ -35,6 +36,7 @@ const copy = lang === 'es'
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#073b4c" />
     <meta name="description" content={description} />
+    {keywords && <meta name="keywords" content={keywords} />}
     <link rel="canonical" href={canonical} />
     <link rel="alternate" hreflang={lang === 'es' ? 'es-CO' : 'en'} href={absUrl(pagePath)} />
     <link rel="alternate" hreflang={lang === 'es' ? 'en' : 'es-CO'} href={absUrl(alternateHref)} />

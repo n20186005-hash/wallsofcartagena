@@ -1,0 +1,392 @@
+[
+  {
+    "slug": "baluarte-de-san-ignacio",
+    "name": "Baluarte de San Ignacio",
+    "group": "wall",
+    "es": {
+      "history": "Defendía el frente de la bahía y el acceso hacia Bocagrande.",
+      "walk": "Desde San Pedro Claver, acércate al borde del recinto. Encuadra el parapeto bajo con la bahía detrás."
+    },
+    "en": {
+      "history": "This bastion guarded the bay front and the approach towards Bocagrande.",
+      "walk": "Walk out from San Pedro Claver towards the edge of the enclosure. Frame the low parapet against the bay."
+    }
+  },
+  {
+    "slug": "baluarte-de-san-francisco-javier",
+    "name": "Baluarte de San Francisco Javier",
+    "group": "wall",
+    "es": {
+      "history": "Los cestos usados en sus cimientos dieron origen al antiguo nombre de Los Cestones.",
+      "walk": "Llega por la plaza de Santa Teresa y busca el ángulo donde el muro cambia de dirección. Fotografía el perfil desde la plaza."
+    },
+    "en": {
+      "history": "Baskets used in the foundations gave this bastion its former name of Los Cestones.",
+      "walk": "Approach from Plaza de Santa Teresa and look for the change in direction of the wall. Photograph the outline from the square."
+    }
+  },
+  {
+    "slug": "baluarte-de-santiago-apostol",
+    "name": "Baluarte de Santiago Apóstol",
+    "group": "wall",
+    "es": {
+      "history": "Formó parte del primer tramo que protegió el frente de Santo Domingo.",
+      "walk": "Desde San Francisco Javier sigue la línea exterior hacia Santiago. Mira de lado a lo largo de la cortina para distinguir el saliente."
+    },
+    "en": {
+      "history": "It belonged to the early works protecting the Santo Domingo front.",
+      "walk": "Follow the wall from San Francisco Javier towards Santiago. Look along the curtain wall from the side to pick out the projecting bastion."
+    }
+  },
+  {
+    "slug": "baluarte-de-santa-cruz",
+    "name": "Baluarte de Santa Cruz",
+    "group": "wall",
+    "es": {
+      "history": "Se levantó sobre uno de los flancos marítimos más expuestos de la ciudad.",
+      "walk": "Desde Santo Domingo sigue el frente marítimo. Incluye el lado exterior del muro y el horizonte para mostrar su orientación."
+    },
+    "en": {
+      "history": "It was built on one of the city's most exposed seaward flanks.",
+      "walk": "Follow the seaward front from Santo Domingo. Include the outer face and horizon to show which way the defence faces."
+    }
+  },
+  {
+    "slug": "baluarte-de-la-merced",
+    "name": "Baluarte de La Merced",
+    "group": "wall",
+    "es": {
+      "history": "Tomó el nombre del convento cercano. Los temporales dañaron repetidas veces este frente.",
+      "walk": "Desde la plaza de la Merced camina hacia la muralla. Compara el perfil exterior con las fachadas resguardadas del interior."
+    },
+    "en": {
+      "history": "Named after the nearby convent, this stretch suffered repeated storm damage.",
+      "walk": "Walk from Plaza de la Merced towards the ramparts. Contrast the exposed outer profile with the sheltered façades on the city side."
+    }
+  },
+  {
+    "slug": "baluarte-de-san-miguel-de-chambacu",
+    "name": "Baluarte de San Miguel de Chambacú",
+    "group": "wall",
+    "es": {
+      "history": "Defendía el acceso de la Media Luna desde el extremo nororiental de Getsemaní.",
+      "walk": "Localiza primero la Media Luna y sigue el borde de Getsemaní. Desde espacio peatonal busca una vista oblicua del muro."
+    },
+    "en": {
+      "history": "The northeastern end of Getsemaní helped guard the Media Luna approach.",
+      "walk": "Locate Media Luna first and follow the edge of Getsemaní. Look for an oblique view of the wall from the pedestrian side."
+    }
+  },
+  {
+    "slug": "baluarte-de-santa-teresa",
+    "name": "Baluarte de Santa Teresa",
+    "group": "wall",
+    "es": {
+      "history": "El flanco curvo de este baluarte respondía al trazado defensivo de la Media Luna.",
+      "walk": "Acércate desde la Media Luna en Getsemaní. Busca la curva a nivel de calle y compárala con los paños rectos contiguos."
+    },
+    "en": {
+      "history": "This bastion's curved flank followed the defensive layout around Media Luna.",
+      "walk": "Approach from Media Luna in Getsemaní. Find the curve at street level and compare it with the adjoining straight sections."
+    }
+  },
+  {
+    "slug": "baluarte-de-santa-barbara",
+    "name": "Baluarte de Santa Bárbara",
+    "group": "wall",
+    "es": {
+      "history": "Protegía un lado de la antigua puerta terrestre de la Media Luna.",
+      "walk": "Sigue el tramo desde Santa Teresa hacia San José. Usa una vista lateral para separar el ángulo del baluarte de la cortina."
+    },
+    "en": {
+      "history": "It guarded one side of the former land gate at Media Luna.",
+      "walk": "Follow the stretch from Santa Teresa towards San José. A side view separates the projecting angle from the curtain wall."
+    }
+  },
+  {
+    "slug": "baluarte-de-san-jose",
+    "name": "Baluarte de San José",
+    "group": "wall",
+    "es": {
+      "history": "La obra de Getsemaní conserva elementos asociados al cuerpo de guardia, entre ellos una garita.",
+      "walk": "Llega por el borde del barrio desde Santa Bárbara. Busca la silueta de la garita desde abajo antes de elegir un encuadre."
+    },
+    "en": {
+      "history": "This Getsemaní fortification retains features associated with the guard, including a sentry box.",
+      "walk": "Walk the neighbourhood perimeter from Santa Bárbara. Pick out the sentry box from below before choosing a camera position."
+    }
+  },
+  {
+    "slug": "baluarte-del-reducto",
+    "name": "Baluarte del Reducto",
+    "group": "wall",
+    "es": {
+      "history": "El puente Román modificó la continuidad del antiguo recinto de Getsemaní junto al Reducto.",
+      "walk": "Acércate desde el extremo de Getsemaní que da al puente Román. Desde la acera incluye el muro y el paso al barrio Manga."
+    },
+    "en": {
+      "history": "The construction of Puente Román broke the old line of Getsemaní's walls beside the Reducto.",
+      "walk": "Approach the Puente Román end of Getsemaní. From the pavement, frame the wall with the crossing towards Manga."
+    }
+  },
+  {
+    "slug": "museo-historico-de-cartagena",
+    "name": "Museo Histórico de Cartagena",
+    "group": "museum",
+    "es": {
+      "history": "El antiguo Palacio de la Inquisición alberga el museo histórico de la ciudad.",
+      "walk": "Desde el parque de Bolívar busca la portada del palacio. Observa su escala desde el lado opuesto y reserva el interior para después."
+    },
+    "en": {
+      "history": "The city's historical museum occupies the former Palace of the Inquisition.",
+      "walk": "From Parque de Bolívar find the palace entrance. Study its scale from the opposite side before visiting the interior."
+    }
+  },
+  {
+    "slug": "museo-del-oro-zenu",
+    "name": "Museo del Oro Zenú",
+    "group": "museum",
+    "es": {
+      "history": "La colección sitúa al pueblo zenú y su trabajo de los metales en la historia del Caribe colombiano.",
+      "walk": "Busca la entrada desde el parque de Bolívar. Dentro compara las formas de las piezas con sus cartelas antes de fotografiar donde esté permitido."
+    },
+    "en": {
+      "history": "The collection places Zenú metalwork in the wider history of Colombia's Caribbean region.",
+      "walk": "Find the entrance from Parque de Bolívar. Inside, compare the shapes of the objects with their labels before taking any permitted photographs."
+    }
+  },
+  {
+    "slug": "museo-de-arte-moderno-de-cartagena",
+    "name": "Museo de Arte Moderno de Cartagena",
+    "group": "museum",
+    "es": {
+      "history": "Una colección de arte moderno y contemporáneo ocupa un espacio frente a la plaza de San Pedro Claver.",
+      "walk": "Desde la Aduana entra en la plaza de San Pedro Claver y busca el museo. Encuadra la fachada desde la plaza sin ocupar la puerta."
+    },
+    "en": {
+      "history": "A modern and contemporary art collection faces Plaza de San Pedro Claver.",
+      "walk": "Walk from Aduana into Plaza de San Pedro Claver and locate the museum. Photograph the façade from the square, clear of the doorway."
+    }
+  },
+  {
+    "slug": "casa-museo-rafael-nunez",
+    "name": "Casa Museo Rafael Núñez",
+    "group": "museum",
+    "es": {
+      "history": "La residencia de Rafael Núñez en El Cabrero permite conocer la vida política colombiana del siglo XIX.",
+      "walk": "Desde el parque Apolo busca la casa y compara su galería con las fachadas compactas del centro amurallado. Observa primero desde la calle."
+    },
+    "en": {
+      "history": "Rafael Núñez's former home in El Cabrero introduces nineteenth-century Colombian political life.",
+      "walk": "From Parque Apolo find the house and compare its gallery with the compact façades inside the walls. Start with a street-side view."
+    }
+  },
+  {
+    "slug": "casa-museo-la-presentacion",
+    "name": "Casa Museo La Presentación",
+    "group": "museum",
+    "es": {
+      "history": "La antigua casa de las Hermanas de la Presentación se convirtió en espacio para las artes.",
+      "walk": "Desde el teatro Adolfo Mejía continúa por las calles del centro hasta la entrada señalizada. Busca el contraste entre vivienda histórica y arte expuesto."
+    },
+    "en": {
+      "history": "The former home of the Sisters of the Presentation became an arts space.",
+      "walk": "From Teatro Adolfo Mejía follow the old town streets to the signed entrance. Look for the contrast between the historic house and the art on display."
+    }
+  },
+  {
+    "slug": "plaza-de-la-aduana",
+    "name": "Plaza de la Aduana",
+    "group": "square",
+    "es": {
+      "history": "Su nombre conserva la relación entre el puerto y la administración de las mercancías.",
+      "walk": "Entra desde la plaza de los Coches. Cruza en diagonal para apreciar la amplitud del espacio y la continuidad de las fachadas."
+    },
+    "en": {
+      "history": "Its name recalls the link between the port and the administration of trade.",
+      "walk": "Enter from Plaza de los Coches. Cross diagonally to see the breadth of the square and the continuous line of façades."
+    }
+  },
+  {
+    "slug": "plaza-de-los-coches",
+    "name": "Plaza de los Coches",
+    "group": "square",
+    "es": {
+      "history": "La plaza se abre al lado interior de la entrada histórica de la Torre del Reloj.",
+      "walk": "Atraviesa el arco a pie. Gírate bajo los soportales del Portal de los Dulces para encuadrar la plaza y la puerta juntas."
+    },
+    "en": {
+      "history": "The square opens immediately inside the historic Clock Tower gateway.",
+      "walk": "Walk through the arch. Turn around at the Portal de los Dulces arcade to frame the square and gate together."
+    }
+  },
+  {
+    "slug": "plaza-de-la-proclamacion",
+    "name": "Plaza de la Proclamación",
+    "group": "square",
+    "es": {
+      "history": "Recuerda la proclamación de independencia de Cartagena del 11 de noviembre de 1811.",
+      "walk": "Sal del parque de Bolívar hacia la catedral. Desde el borde de la plaza observa la relación entre el templo y el antiguo centro administrativo."
+    },
+    "en": {
+      "history": "Its name commemorates Cartagena's declaration of independence on 11 November 1811.",
+      "walk": "Leave Parque de Bolívar towards the cathedral. From the edge of the square observe how the church meets the historic administrative centre."
+    }
+  },
+  {
+    "slug": "plaza-fernandez-de-madrid",
+    "name": "Plaza Fernández de Madrid",
+    "group": "square",
+    "es": {
+      "history": "El nombre recuerda a José Fernández de Madrid, figura de la independencia nacida en Cartagena.",
+      "walk": "Acércate desde San Diego y rodea la plaza hasta distinguir Santo Toribio. Desde la acera opuesta caben el templo y las casas en el mismo plano."
+    },
+    "en": {
+      "history": "The square honours José Fernández de Madrid, a Cartagena-born figure of the independence period.",
+      "walk": "Approach from San Diego and circle the square until Santo Toribio comes into view. The opposite pavement frames both church and houses."
+    }
+  },
+  {
+    "slug": "plaza-de-la-merced",
+    "name": "Plaza de la Merced",
+    "group": "square",
+    "es": {
+      "history": "La historia cultural de esta plaza está ligada al teatro Adolfo Mejía y al antiguo conjunto de La Merced.",
+      "walk": "Camina desde la muralla hacia el teatro. Retrocede hasta el borde de la plaza para ver la fachada completa del auditorio."
+    },
+    "en": {
+      "history": "The square's cultural history is tied to Teatro Adolfo Mejía and the former La Merced complex.",
+      "walk": "Walk from the ramparts towards the theatre. Step back to the edge of the square for a full view of the auditorium façade."
+    }
+  },
+  {
+    "slug": "plaza-de-la-trinidad",
+    "name": "Plaza de la Trinidad",
+    "group": "square",
+    "es": {
+      "history": "La plaza de Getsemaní se organiza en torno a la iglesia de la Trinidad y las calles del barrio.",
+      "walk": "Llega a pie desde el parque del Centenario. Desde un lateral de la plaza mira hacia la iglesia y deja libres las escaleras."
+    },
+    "en": {
+      "history": "Getsemaní's square centres on the Trinidad church and its neighbourhood streets.",
+      "walk": "Walk in from Parque del Centenario. View the church from the side of the square and leave the steps clear."
+    }
+  },
+  {
+    "slug": "plaza-del-pozo",
+    "name": "Plaza del Pozo",
+    "group": "square",
+    "es": {
+      "history": "El nombre de la plaza recuerda un pozo desaparecido de Getsemaní.",
+      "walk": "Desde la Trinidad recorre las calles del barrio hasta la plaza. Busca una esquina desde la que se vean las casas y el espacio abierto."
+    },
+    "en": {
+      "history": "This Getsemaní square takes its name from a well that no longer survives.",
+      "walk": "Follow the neighbourhood streets from Trinidad to the square. Choose a corner that brings the houses and open space into one view."
+    }
+  },
+  {
+    "slug": "iglesia-de-san-pedro-claver",
+    "name": "Iglesia de San Pedro Claver",
+    "group": "church",
+    "es": {
+      "history": "El santuario conserva la memoria de Pedro Claver y del pasado esclavista del puerto.",
+      "walk": "Desde la Aduana sigue hacia la plaza de San Pedro Claver. Encuadra la fachada con espacio para la cúpula y consulta allí el acceso al santuario."
+    },
+    "en": {
+      "history": "The sanctuary preserves the memory of Pedro Claver and the port's history of slavery.",
+      "walk": "Walk from Aduana towards Plaza de San Pedro Claver. Leave room in the frame for the dome and ask at the sanctuary about visiting inside."
+    }
+  },
+  {
+    "slug": "catedral-de-santa-catalina-de-alejandria",
+    "name": "Catedral de Santa Catalina de Alejandría",
+    "group": "church",
+    "es": {
+      "history": "La catedral forma parte del conjunto religioso colonial del centro amurallado.",
+      "walk": "Acércate desde la plaza de la Proclamación. Compara la vista corta de la portada con la silueta de la torre desde las calles contiguas."
+    },
+    "en": {
+      "history": "The cathedral belongs to the colonial religious ensemble of the walled centre.",
+      "walk": "Approach from Plaza de la Proclamación. Compare a close view of the entrance with the silhouette of the tower from adjoining streets."
+    }
+  },
+  {
+    "slug": "iglesia-de-santo-toribio",
+    "name": "Iglesia de Santo Toribio",
+    "group": "church",
+    "es": {
+      "history": "La iglesia colonial de San Diego conserva pinturas murales y un retablo de altar.",
+      "walk": "Busca la entrada en la plaza Fernández de Madrid. Contempla la fachada desde la plaza y pregunta si se puede ver el retablo."
+    },
+    "en": {
+      "history": "This colonial church in San Diego preserves wall paintings and an altarpiece.",
+      "walk": "Find the entrance on Plaza Fernández de Madrid. View the façade from the square and ask whether the altarpiece can be visited."
+    }
+  },
+  {
+    "slug": "ermita-del-cabrero",
+    "name": "Ermita del Cabrero",
+    "group": "church",
+    "es": {
+      "history": "Esta iglesia del siglo XIX forma parte del paisaje histórico de El Cabrero fuera de las murallas.",
+      "walk": "Desde la Casa Museo Rafael Núñez dirígete al entorno del parque Apolo. Encuadra el templo desde el sendero sin bloquear el acceso."
+    },
+    "en": {
+      "history": "This nineteenth-century church is part of El Cabrero's historic landscape outside the walls.",
+      "walk": "From Casa Museo Rafael Núñez head towards Parque Apolo. Frame the church from the path while keeping its entrance clear."
+    }
+  },
+  {
+    "slug": "parque-de-bolivar",
+    "name": "Parque de Bolívar",
+    "group": "park",
+    "es": {
+      "history": "La estatua ecuestre de Simón Bolívar vincula el parque con la memoria de la independencia.",
+      "walk": "Entra por el lado del Museo Histórico y busca el monumento entre los árboles. Desde el sendero incluye pedestal y copa de los árboles."
+    },
+    "en": {
+      "history": "An equestrian statue of Simón Bolívar connects the park with the memory of independence.",
+      "walk": "Enter from the historical museum side and look for the monument among the trees. From the path frame the pedestal against the canopy."
+    }
+  },
+  {
+    "slug": "parque-de-la-marina",
+    "name": "Parque de la Marina",
+    "group": "park",
+    "es": {
+      "history": "El parque recuerda la tradición naval de Cartagena y contiene un monumento a los marinos.",
+      "walk": "Llega desde San Pedro Claver hacia el frente de la bahía. Busca una vista del monumento desde el paseo sin entrar en calzada."
+    },
+    "en": {
+      "history": "The park commemorates Cartagena's naval tradition with a monument to its sailors.",
+      "walk": "Walk from San Pedro Claver towards the bay front. Choose a view of the monument from the footpath without stepping into traffic."
+    }
+  },
+  {
+    "slug": "parque-apolo",
+    "name": "Parque Apolo",
+    "group": "park",
+    "es": {
+      "history": "Este parque de El Cabrero reúne memoria cívica y el entorno histórico de la residencia de Rafael Núñez.",
+      "walk": "Desde la ermita recorre los senderos hacia los bustos. Fotografía sus inscripciones de frente y vuelve a la casa museo por el borde del parque."
+    },
+    "en": {
+      "history": "This El Cabrero park connects civic memorials with the setting of Rafael Núñez's former residence.",
+      "walk": "Walk from the chapel towards the busts. Photograph their inscriptions straight on and return to the house museum along the edge of the park."
+    }
+  },
+  {
+    "slug": "parque-del-centenario",
+    "name": "Parque del Centenario",
+    "group": "park",
+    "es": {
+      "history": "El parque es un espacio verde histórico en el borde de Getsemaní, entre el barrio y el recinto central.",
+      "walk": "Desde el Camellón de los Mártires busca el acceso peatonal y sigue el sendero hacia Getsemaní. Usa la arboleda para enmarcar una vista del paseo."
+    },
+    "en": {
+      "history": "This historic green space sits at the edge of Getsemaní between the neighbourhood and the walled centre.",
+      "walk": "From Camellón de los Mártires find the pedestrian gate and follow the path towards Getsemaní. Use the trees to frame the walkway."
+    }
+  }
+]

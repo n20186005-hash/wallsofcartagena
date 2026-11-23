@@ -1,0 +1,14 @@
+---
+import { groups, places, placePath, wallsSource, type Lang } from '../data/place-guide';
+const { lang } = Astro.props as {lang: Lang};
+const es = lang === 'es';
+---
+<section id="cartagena-lugares" class="section shell">
+  <p class="eyebrow">{es ? 'Cartagena de Indias' : 'Around Cartagena'}</p>
+  <h2>{es ? 'Qué visitar a pie desde las murallas' : 'Places to walk to from the walls'}</h2>
+  <p>{es ? 'El recinto histórico formó parte de la defensa del puerto. La Escuela Taller Cartagena de Indias administra los bienes fortificados de su inventario. Las plazas y los parques son espacios urbanos de uso público. Museos e iglesias tienen sus propias condiciones de ingreso. Comprueba en el lugar los tramos abiertos y los accesos durante actos o mantenimiento.' : 'The historic enclosure once defended the port. Escuela Taller Cartagena de Indias manages the fortifications in its inventory. Squares and parks are public urban spaces. Museums and churches set their own entry conditions. Check on site for open sections and access during events or maintenance.'} <a href="https://fortificacionescartagena.com.co/es/institucional/transparencia/">{es ? 'Responsable de la gestión' : 'Management authority'}</a> · <a href={wallsSource}>{es ? 'Inventario de fortificaciones' : 'Fortifications inventory'}</a></p>
+  <div class="groups">{Object.entries(groups).map(([key,labels]) => <div><h3>{labels[es ? 0 : 1]}</h3><ul>{places.filter(p=>p.group===key).map(p=><li><a href={placePath(p,lang)}>{p.name}</a></li>)}</ul></div>)}</div>
+</section>
+<style>
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(13rem,100%),1fr));gap:1.5rem;margin-top:2rem}.groups ul{padding-left:1rem}.groups li{margin:.55rem 0}.groups a,#cartagena-lugares p a{text-decoration:underline;text-underline-offset:.2em}
+</style>

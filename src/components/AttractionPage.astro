@@ -1,5 +1,6 @@
 ---
 import type { Content } from '../data/site-data';
+import PlaceDirectory from './PlaceDirectory.astro';
 import WeatherSection from './WeatherSection.astro';
 
 interface Props {
@@ -101,6 +102,8 @@ const faqSchema = {
     <p class="hero-credit"><a href="https://commons.wikimedia.org/wiki/File:Las_Murallas,_the_walls_of_Cartagena,_Colombia_(24216318379).jpg">Joe Ross · 2016</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> · {content.locale === 'es' ? 'Redimensionada; recorte de presentación' : 'Resized; display crop'}</p>
     <div class="scroll-cue" aria-hidden="true"><span></span>{content.locale === 'es' ? 'Descubre' : 'Discover'}</div>
   </section>
+
+  <PlaceDirectory lang={content.locale} />
 
   <section class="facts-band" aria-label={content.locale === 'es' ? 'Datos principales' : 'Key facts'}>
     <div class="shell facts-grid">

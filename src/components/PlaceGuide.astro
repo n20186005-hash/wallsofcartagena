@@ -1,0 +1,48 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { places, groups, cityMap, wallsSource, placePath, type Place, type Lang } from '../data/place-guide';
+const { place, lang } = Astro.props as {place:Place; lang:Lang};
+const es = lang === 'es';
+const t = (s:string,e:string) => es ? s : e;
+const home = es ? '/' : '/en/';
+const alt = es ? 'en' : 'es';
+const copy = place[lang];
+const [walk,...observations] = copy.walk.split(/(?<=\.) /);
+const map = new URLSearchParams({api:'1',query:place.name+', Cartagena de Indias, Bolívar, Colombia'});
+const maps = 'https://www.google.com/maps/search/?'+map;
+const directions = 'https://www.google.com/maps/dir/?'+new URLSearchParams({api:'1',destination:place.name+', Cartagena de Indias, Colombia',travelmode:'walking'});
+const group = groups[place.group as keyof typeof groups][es ? 0 : 1];
+const peers = places.filter(p=>p.group===place.group);
+const index = peers.findIndex(p=>p.slug===place.slug);
+const related = [peers[(index+1)%peers.length], peers[(index+peers.length-1)%peers.length]];
+const title = place.name + t(' en Cartagena: historia, recorrido y mapa',' in Cartagena: history, walk and map');
+const byGroup:Record<string,string> = {
+  wall:t('Al recorrer la muralla, comprueba en el acceso qué sectores están habilitados. La vista a nivel de calle permite reconocer los ángulos aunque el paso superior esté cerrado.','Check the access point to see which sections are open. A street-level view still reveals the angles when the upper walkway is closed.'),
+  museum:t('Consulta en recepción la exposición disponible, la entrada y las reglas de fotografía. Dedica un tramo separado de la caminata a las salas interiores.','Ask reception which galleries are open, what admission costs and whether photography is allowed. Allow a separate part of the walk for the galleries.'),
+  church:t('Acércate por el espacio público exterior. Antes de entrar consulta los horarios de culto y pide permiso para fotografiar el interior.','Approach from the public space outside. Check service times before going inside, and ask about interior photography.'),
+  square:t('Recorre primero el perímetro para identificar salidas y fachadas. Los puestos y terrazas pueden alterar el espacio libre en el centro.','Walk around the perimeter first to identify exits and façades. Stalls and terraces can change how much open space remains in the centre.'),
+  park:t('Sigue los senderos peatonales y observa los monumentos desde el paseo. Confirma el acceso disponible al llegar, especialmente si hay eventos.','Follow the pedestrian paths and view monuments from the walkway. Check which entrances are available when you arrive, particularly during events.'),
+};
+---
+<BaseLayout lang={lang} htmlLang={lang} title={title} keywords={[place.name,group,'Cartagena de Indias',t('ruta a pie','walking route')].join(', ')} description={copy.history+' '+walk} alternateLang={alt} alternateHref={placePath(place,alt)}>
+<header class="shell mast"><a href={home}>{t('Murallas de Cartagena','Cartagena Walls Guide')}</a><a lang={alt} href={placePath(place,alt)}>{t('English','Español')}</a></header>
+<main class="shell place" id="contenido">
+  <nav><a href={home}>{t('Inicio','Home')}</a> / <a href={home+'#cartagena-lugares'}>{group}</a></nav>
+  <h1>{place.name}</h1>
+  <h2>{t('Historia y entorno','History and setting')}</h2><p>{copy.history}</p>
+  <h2>{t('Qué observar y dónde fotografiar','What to look for and where to photograph it')}</h2><p>{observations.join(' ')}</p>
+  <figure class="photo"><figcaption>{t('Fotografía del lugar pendiente de verificación.','A verified photograph of this location is pending.')}</figcaption></figure>
+  <h2>{t('Ruta a pie y transporte','Walking route and transport')}</h2><p>{walk} {t('Si llegas en taxi, muestra el destino del mapa al conductor y acuerda la bajada en una calle habilitada.','If arriving by taxi, show the mapped destination to the driver and agree on a drop-off on a street open to vehicles.')}</p>
+  <p><a href={maps}>{t('Ver','Find')} {place.name} {t('en Google Maps','on Google Maps')}</a> · <a href={directions}>{t('Indicaciones a pie','Walking directions')}</a></p>
+  <h2>{t('Consejos para la visita','Visiting tips')}</h2><p>{byGroup[place.group]}</p>
+  <h2>{t('Preguntas frecuentes','Frequently asked questions')}</h2>
+  <h3>{t('¿Por dónde comienzo la visita?','Where should I start?')}</h3><p>{walk}</p>
+  <h3>{t('¿Dónde compruebo el acceso de hoy?','Where can I check access today?')}</h3><p>{t('Confirma las condiciones en el lugar. El plano turístico identifica el sitio, pero no informa de cierres o eventos en tiempo real.','Check conditions on site. The city visitor map identifies the place and does not report live closures or events.')}</p>
+  <h2>{t('Otras paradas','More stops')}</h2><ul>{related.map(p=><li><a href={placePath(p,lang)}>{p.name}</a></li>)}</ul>
+  <p><a href={cityMap}>{t('Plano de la Secretaría de Turismo de Cartagena','Cartagena tourism department city map')} (PDF)</a>{place.group==='wall' && <> · <a href={wallsSource}>{t('Inventario patrimonial','Heritage inventory')}</a></>}</p>
+  <a href={home+'#cartagena-lugares'}>{t('Volver a todos los lugares','Back to all places')}</a>
+</main>
+</BaseLayout>
+<style>
+.mast{display:flex;justify-content:space-between;padding-block:1.25rem;border-bottom:1px solid #b8c7c7}.place{max-width:52rem;padding-block:2.5rem 5rem}.place h1{font-size:clamp(2.2rem,6vw,4.6rem);line-height:1.12;margin:1rem 0}.place h2{margin:2rem 0 .5rem;font-size:1.65rem}.place h3{margin:1rem 0 .25rem}.place p{line-height:1.65;margin:.7rem 0}.place a,.mast a{text-decoration:underline;text-underline-offset:.18em}.photo{background:#eef2ef;color:#34514e;padding:1rem;margin:1.25rem 0}.place li{margin:.5rem 0}
+</style>
