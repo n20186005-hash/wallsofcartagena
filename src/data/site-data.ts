@@ -889,13 +889,13 @@ export const legalContent = {
         {
           "title": "Otros servicios",
           "paragraphs": [
-            "El mapa integrado carga Google Maps, que aplica su propia política independientemente del control de Analytics. El pronóstico procede de Open-Meteo a través de un endpoint de este sitio. Las fotografías y los recursos del sitio se sirven desde el alojamiento."
+            "El mapa integrado carga Google Maps, que aplica su propia política independientemente del control de Analytics. Este sitio no solicita automáticamente datos meteorológicos. Cuando abres el pronóstico externo, se aplica la política de privacidad del sitio de destino. Las fotografías y los recursos del sitio se sirven desde el alojamiento."
           ]
         },
         {
           "title": "Información adicional",
           "paragraphs": [
-            "Consulta la política de Google en https://policies.google.com/privacy y la de Open-Meteo en https://open-meteo.com/en/terms. Las preferencias no controlan tratamientos del alojamiento ni otras páginas abiertas."
+            "Consulta la política de Google en https://policies.google.com/privacy. Las preferencias no controlan tratamientos del alojamiento ni otras páginas abiertas."
           ]
         }
       ]
@@ -975,13 +975,13 @@ export const legalContent = {
         {
           "title": "Other services",
           "paragraphs": [
-            "The embedded map loads Google Maps, which applies its own policy independently of the Analytics control. Forecasts come from Open-Meteo through this site’s endpoint. Photos and site resources are served by the host."
+            "The embedded map loads Google Maps, which applies its own policy independently of the Analytics control. This site does not automatically request weather data. The external forecast provider’s privacy policy applies if you follow the link. Photos and site resources are served by the host."
           ]
         },
         {
           "title": "Further information",
           "paragraphs": [
-            "See Google’s policy at https://policies.google.com/privacy and Open-Meteo’s terms at https://open-meteo.com/en/terms. Preferences do not control hosting processing or other open pages."
+            "See Google’s policy at https://policies.google.com/privacy. Preferences do not control hosting processing or other open pages."
           ]
         }
       ]
