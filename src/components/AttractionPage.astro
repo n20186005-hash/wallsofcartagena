@@ -307,6 +307,7 @@ const faqSchema = {
         <p class="eyebrow">{content.itineraries.kicker}</p>
         <h2 id="itineraries-title">{content.itineraries.title}</h2>
         <p>{content.itineraries.intro}</p>
+        <a class="map-link" href={content.locale === 'es' ? '/cartagena-travel-map/' : '/en/cartagena-travel-map/'}>{content.locale === 'es' ? 'Mapa de cinco rutas por Cartagena y sus alrededores' : 'Five-route map of Cartagena and its surroundings'} →</a>
       </div>
       <div class="itinerary-grid">
         {content.itineraries.routes.map((r) => (

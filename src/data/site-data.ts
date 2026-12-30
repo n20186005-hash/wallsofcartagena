@@ -441,7 +441,7 @@ export const content: Record<Locale, Content> = {
     },
     "footer": {
       "nonprofit": "Guía independiente de visitantes. No es el sitio del administrador del patrimonio.",
-      "authorities": "La información patrimonial se contrasta con materiales públicos de UNESCO, Colombia Travel y el Aeropuerto Internacional Rafael Núñez; no contiene recomendaciones comerciales.",
+      "authorities": "La información patrimonial se contrasta con materiales públicos de UNESCO, Colombia Travel y el Aeropuerto Internacional Rafael Núñez. Somos una guía turística independiente. No gestionamos reservas directamente. Podemos recibir una comisión si reservas a través de enlaces externos con un aviso de comisión.",
       "copyright": "© 2026 Guía de las Murallas de Cartagena. Todos los derechos reservados.",
       "photo": "Los derechos de las fotografías pertenecen a sus autores originales. Imagen de muralla: Joe Ross, bajo CC BY-SA 2.0.",
       "credit": "Diseñada como un recurso educativo independiente sobre el patrimonio de Cartagena de Indias."
@@ -860,7 +860,7 @@ export const content: Record<Locale, Content> = {
     },
     "footer": {
       "nonprofit": "Independent visitor guide. This is not the heritage administrator’s website.",
-      "authorities": "Heritage information is checked against public material from UNESCO, Colombia Travel, and Rafael Núñez International Airport; it contains no commercial recommendations.",
+      "authorities": "Heritage information is checked against public material from UNESCO, Colombia Travel, and Rafael Núñez International Airport. We are an independent travel guide. We do not handle bookings directly. We may earn a commission when you book through external links marked with a commission notice.",
       "copyright": "© 2026 Cartagena Walls Guide. All rights reserved.",
       "photo": "Photographs remain the property of their original authors. Wall image: Joe Ross, under CC BY-SA 2.0.",
       "credit": "Designed as an independent educational resource about the heritage of Cartagena de Indias."
@@ -877,7 +877,7 @@ export const legalContent = {
         {
           "title": "Datos y funciones",
           "paragraphs": [
-            "Esta guía no ofrece cuentas, reservas ni un formulario de contacto. El alojamiento recibe los datos técnicos necesarios para servir solicitudes. No afirmamos que la medición sea anónima."
+            "Esta guía no ofrece cuentas ni formularios de contacto y no gestiona reservas directamente. El alojamiento recibe los datos técnicos necesarios para servir solicitudes. No afirmamos que la medición sea anónima."
           ]
         },
         {
@@ -913,7 +913,7 @@ export const legalContent = {
         {
           "title": "Uso del contenido",
           "paragraphs": [
-            "El contenido se ofrece exclusivamente con fines informativos y educativos. Somos una guía turística independiente de terceros y no estamos afiliados a ningún atractivo, entidad gubernamental, organización oficial u operador comercial."
+            "El contenido se ofrece exclusivamente con fines informativos y educativos. No representamos a los atractivos turísticos ni a las autoridades. Somos una guía turística independiente. No gestionamos reservas directamente. Podemos recibir una comisión si reservas a través de enlaces externos con un aviso de comisión."
           ]
         },
         {
@@ -963,7 +963,7 @@ export const legalContent = {
         {
           "title": "Data and features",
           "paragraphs": [
-            "This guide provides no accounts, bookings or contact form. Hosting receives the technical data needed to serve requests. We do not claim measurement is anonymous."
+            "This guide offers no accounts or contact form and does not handle bookings directly. Hosting receives the technical data needed to serve requests. We do not claim measurement is anonymous."
           ]
         },
         {
@@ -999,7 +999,7 @@ export const legalContent = {
         {
           "title": "Use of content",
           "paragraphs": [
-            "Content is provided for informational and educational purposes only. We are an independent third-party visitor guide and are not affiliated with any attraction, government body, official organisation, or commercial operator."
+            "Content is provided for informational and educational purposes only. We do not represent attractions or public authorities. We are an independent travel guide. We do not handle bookings directly. We may earn a commission when you book through external links marked with a commission notice."
           ]
         },
         {

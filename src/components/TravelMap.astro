@@ -1,0 +1,135 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+interface Props { lang: 'es' | 'en' }
+const {lang} = Astro.props;
+const es = lang === 'es';
+const t = (a:string,b:string) => es ? a : b;
+const home = t('/','/en/');
+const alt = t('/en/','/')+'cartagena-travel-map/';
+const title = t('Mapa de Cartagena de Indias | 5 rutas desde el Centro','Cartagena Travel Map | 5 Routes from the Old Town');
+const description = t('Elige entre cinco rutas por Cartagena de Indias, Turbaco y Palenque. Compara caminatas, traslados de regreso, entradas y planes con niños.','Choose from five routes in Cartagena, Turbaco and Palenque. Compare walking times, return rides, admission and family stops before you book.');
+const place = (slug:string) => t('/lugares/','/en/places/')+slug+'/';
+const routes = [
+{
+color:'#9a4320', label:t('Historia','History'), name:t('Del mercado a la fachada de San Pedro','From the market square to San Pedro'),
+time:'60–90 min', tip:t('Para una primera mañana, sigue las plazas hacia el suroeste. Puedes hacer todo el tramo exterior sin reserva. Si quieres entrar al santuario, consulta por separado las visitas y los actos de culto.','For a first morning, follow the squares southwest. Walk the outdoor route without a booking. For the sanctuary interior, check visitor access and services separately.'),
+stops:[
+['Plaza de los Coches',place('plaza-de-los-coches'),'15–20',t('Empieza temprano dentro de la Torre del Reloj. Recorre los portales sin tapar el paso. Acceso libre.','Start early just inside the clock gate. Follow the arcades and keep entrances clear. Free access.')],
+['Plaza de la Aduana',place('plaza-de-la-aduana'),'15–20',t('Camina 3–5 min por el extremo sur de la plaza. Antes de que apriete el sol, mira la longitud de la antigua fachada aduanera. Plaza libre.','Walk 3–5 min from the south end of the square. Take in the length of the customs building before the sun gets high. Free square.')],
+['Plaza de San Pedro Claver',place('iglesia-de-san-pedro-claver'),'20–25',t('Sigue 3–5 min a pie hacia la iglesia. A media mañana compara la piedra del templo con las esculturas de la plaza. Exterior gratuito.','Walk 3–5 min toward the church. In midmorning compare the church stonework with the sculptures in the square. Free outside.')]
+]},
+{
+color:'#246140',label:t('Naturaleza','Nature'),name:t('Turbaco por la copa de los árboles','The tree canopy of Turbaco'),time:'3–4 h',
+tip:t('Para quien quiere sombra y tiempo para observar. Acuerda ida y vuelta desde el Centro con el conductor, 30–60 min por trayecto. Pregunta al Jardín Botánico Guillermo Piñeres por tarifa, guía y senderos abiertos antes de salir. El orden de las colecciones se adapta al circuito habilitado.','For shade and slow observation, arrange a driver from the Old Town and back, allowing 30–60 min each way. Ask Guillermo Piñeres Botanical Garden about admission, guiding fees and open paths before leaving. Follow the available circuit even if it changes the order below.'),
+stops:[
+['Arboreto','','25–35',t('Llega en carro al abrir. Paga la entrada y pide en recepción el camino a los árboles rotulados. Compara las cortezas.','Arrive by car at opening. Pay admission and ask reception for the path to the labelled trees. Compare their bark.')],
+['Palmetum','','20–25',t('Reserva 5–15 min a pie por los senderos indicados. A media mañana busca hojas en abanico y en pluma. Dentro del jardín.','Allow 5–15 min on marked paths. Look for fan and feather shapes in the morning light. Inside the ticketed garden.')],
+['Huerto','','15–25',t('Deja otros 5–15 min a pie antes del mediodía. Identifica frutales sin recolectar. Confirma el acceso con el jardín y vuelve a recepción para la recogida.','Allow another 5–15 min on foot before noon. Identify fruit trees without picking. Check access with staff and meet your driver back at reception.')]
+]},
+{
+color:'#165a89',label:t('Bahía','Bay'),name:t('La bahía desde tierra','The bay from shore'),time:'75–105 min',
+tip:t('Para ver el puerto sin navegar, camina de día desde Getsemaní al borde del Centro. No necesitas billete. Si añades un barco otro día, verifica operador, tasa de muelle, regreso y autorización de zarpe antes de pagar. El viento puede suspender salidas.','For harbour views without sailing, walk in daylight from Getsemaní to the edge of the Old Town. No boat ticket needed. For a separate sailing, check operator, pier fee, return and departure clearance before paying. Wind can suspend departures.'),
+stops:[
+['Muelle de los Pegasos','','15–20',t('Empieza a media tarde junto a los caballos alados. Observa las embarcaciones desde el paseo público gratuito.','Begin in midafternoon at the winged horses. Watch the boats from the free public promenade.')],
+['Muelle de La Bodeguita','','10–15',t('Rodea la cabecera de la bahía a pie, 10–20 min por cruces señalizados. Con luz, localiza la taquilla desde la calle. Quédate fuera de las filas de embarque.','Walk around the head of the bay, allowing 10–20 min via marked crossings. Find the ticket office from the street in daylight. Stay outside boarding queues.')],
+['Parque de la Marina',place('parque-de-la-marina'),'20–30',t('Usa el cruce habilitado hacia el parque, 5–10 min a pie. Termina antes de oscurecer en el espacio público gratuito. Si hay obras, vuelve por la vía peatonal abierta.','Take an open crossing toward the park, 5–10 min on foot. Finish before dark in the free public space. If works block access, retrace the open pedestrian route.')]
+]},
+{
+color:'#794581',label:t('Familias','Families'),name:t('Un juego de formas junto al parque','A shape hunt by the park'),time:'90–120 min',
+tip:t('Con niños, elige una mañana con el museo abierto. Consulta el calendario del Banco de la República y pregunta por cupos de grupos. Si está cerrado, haz solo las dos paradas exteriores y acorta el paseo.','With children, pick a morning when the museum opens. Check the Banco de la República calendar and ask about group capacity. If closed, keep the two outdoor stops and shorten the walk.'),
+stops:[
+['Parque de Bolívar',place('parque-de-bolivar'),'15–20',t('Comienza antes de la visita en la zona pública gratuita. Elige una forma de hoja para buscarla después en el museo.','Start before your visit in the free public area. Pick a leaf shape to look for later in the museum.')],
+['Museo del Oro Zenú',place('museo-del-oro-zenu'),'35–50',t('Camina 2–5 min al acceso frente al parque al abrir el museo. Confirma la entrada gratuita y el aforo en recepción. Busca un motivo repetido en las piezas de metal.','Walk 2–5 min to the park-facing entrance at opening. Confirm free admission and capacity at reception. Find a repeating pattern in the metalwork.')],
+['Plaza de la Proclamación',place('plaza-de-la-proclamacion'),'15–20',t('Camina 3–6 min hacia la catedral. Antes del almuerzo, dibujen un arco desde la plaza de acceso libre. Eviten escalones mojados y dejen libre la puerta.','Walk 3–6 min toward the cathedral. Before lunch, sketch an arch from the free square. Avoid wet steps and keep the doorway clear.')]
+]},
+{
+color:'#844a0f',label:t('Campo','Rural'),name:'San Basilio de Palenque',time:'6–8 h',
+tip:t('Para conocer la vida de un pueblo de tradición palenquera, acuerda con un guía local la acogida, el idioma y el precio antes de viajar. Calcula 80–120 min por carretera en cada sentido desde el Centro. Separa transporte, almuerzo y talleres en el presupuesto. Confirma el regreso antes de bajar del carro.','To learn about village life and Palenquero traditions, agree on a welcome, language and price with a local guide before travelling. Allow 80–120 min by road each way from the Old Town. Budget separately for transport, lunch and workshops. Confirm the return before getting out of the car.'),
+stops:[
+['Monumento a Benkos Biohó','','25–35',t('Sal temprano en carro y reúnete por la mañana en la plaza principal. Desde el espacio público escucha la historia del líder cimarrón. El relato guiado se paga según lo acordado.','Leave early by car and meet in the main square in the morning. Hear the story of the maroon leader from public space. Pay for guiding as agreed.')],
+['Iglesia de San Basilio de Palenque','','10–15',t('Cruza la plaza a pie, 1–3 min. A media mañana observa la fachada sin costo. Respeta los oficios y pide permiso antes de retratar personas.','Cross the square on foot in 1–3 min. See the façade free in midmorning. Respect services and ask before photographing people.')],
+['Gimnasio Kid Pambelé','','20–30',t('Reserva 10–25 min para llegar a pie con el guía antes de almorzar. Busca la estatua del boxeador desde fuera. Entrar o asistir a un entrenamiento requiere permiso y acordar cualquier costo.','Allow 10–25 min to walk with your guide before lunch. Look for the boxer’s statue outside. Entry or watching training requires permission and agreement on any fee.')]
+]}];
+const walk = 'https://www.viator.com/tours/Cartagena/CARTAGENA-INTO-THE-WALLS-OF-THE-CITY/d4498-136461P1?pid=P00339361&mcid=42383&medium=link&campaign=wallsofcartagena-com';
+const faq = [
+[t('¿Qué hago con solo una hora?','What fits in one hour?'),t('Elige las tres plazas de la ruta 1 sin entrar a edificios. Si hay una procesión, termina en la Aduana.','Walk the three squares on route 1 without entering buildings. If a procession blocks the way, finish at Aduana.')],
+[t('¿Se puede ir sin carro?','Can I go without a car?'),t('Las rutas 1, 3 y 4 son a pie. Para Turbaco o Palenque puedes contratar transporte de ida y vuelta sin alquilar vehículo.','Routes 1, 3 and 4 are walks. For Turbaco or Palenque book return transport without renting a car.')],
+[t('¿Dónde ir con niños si llueve?','Where can children go in rain?'),t('Si el Museo del Oro Zenú está abierto, empieza dentro. Deja el parque para cuando pase la lluvia y evita el muelle con tormenta.','Start inside the Zenú museum if open. Save the park until rain clears and avoid the pier during storms.')],
+[t('¿Puedo hacer Palenque antes de embarcar?','Can I visit Palenque before boarding a boat?'),t('Dedícale otro día. El regreso por carretera es variable y una reserva no garantiza el zarpe si cambian las condiciones.','Give it a separate day. Road returns vary and a reservation cannot guarantee sailing in changing conditions.')]
+];
+const sources = [["Colombia Travel · Centro","https://colombia.travel/es/cartagena-de-indias/recorrido-por-el-centro-historico-de-cartagena-de-indias"],["Jardín Botánico","https://www.jbgp.org.co/"],["Jardín · Colecciones","https://data.jbgp.org.co/es/living-collections/"],["Alcaldía · Los Pegasos","https://www.cartagena.gov.co/noticias/alcalde-dumek-turbay-entrega-recuperado-muelle-pegasos-para-el-disfrute-cartageneros-visitantes"],["Alcaldía · La Bodeguita","https://www.cartagena.gov.co/noticias/muelle-bodeguita-retoma-zarpe-embarcaciones-toda-zona-insular-cartagena"],["Banco de la República","https://www.banrepcultural.org/cartagena/visita"],["ICULTUR · Palenque","https://www.icultur.gov.co/Documentos/informacion_interes/CARACTERIZACION-GRUPOS-DE-VALOR-SECTOR-TURISMO.pdf#page=33"],["Cartel Urbano · Pambelé","https://cartelurbano.com/historias/los-habitantes-del-pueblo-cimarron-aun-conservan-sus-costumbres-africanas"],["Policía Nacional","https://www.policia.gov.co/directorio/292338?page=0"],["Colombia Travel","https://colombia.travel/es/informacion-practica/acerca-de-colombia"]];
+const paths = [
+[[220,126],[165,169],[108,196]],
+[[55,394],[162,394],[269,394]],
+[[294,160],[211,238],[127,256]],
+[[67,112],[113,122],[145,85]],
+[[55,503],[162,503],[269,503]]
+];
+---
+<BaseLayout lang={lang} htmlLang={t('es-CO','en')} siteName={t('Guía de las Murallas de Cartagena','Cartagena Walls Visitor Guide')} title={title} description={description} alternateHref={alt}>
+<main id="contenido" class="atlas">
+<nav><a href={home}>← {t('Murallas de Cartagena','Walls of Cartagena')}</a><a href={alt} hreflang={t('en','es-CO')}>{t('English','Español')}</a></nav>
+<h1>{t('Cartagena de Indias en cinco rutas','Cartagena de Indias in five routes')}</h1>
+<p>{t('¿Tienes una mañana o un día entero? Elige las plazas históricas, el paseo por la bahía o el museo con niños si quieres moverte a pie. Para caminar entre árboles en Turbaco o conocer San Basilio de Palenque, reserva tiempo para volver por carretera.','A spare morning or a full day? Pick the historic squares, the bay walk or the museum with children to stay on foot. For the trees of Turbaco or the village of San Basilio de Palenque, set aside time for the road back.')}</p>
+<div class="guide">
+<figure>
+<svg viewBox="0 0 360 552" role="img" aria-labelledby="key">
+<title id="key">{t('Centro y bahía con dos circuitos rurales aparte. El primer número indica la ruta y el segundo la parada.','Old Town and bay with two separate country trips. Numbers show route then stop.')}</title>
+<rect width="360" height="552" fill="#f8f1da" rx="14"/>
+<path d="M0 0H109Q29 29 0 153ZM360 289H30L111 278L190 262L244 186Q233 142 266 148L321 202Z" fill="#9bd8db"/>
+<path d="M26 141L66 58L178 33L244 115L215 163L98 235Z" stroke="#cebb92" stroke-width="7" stroke-linejoin="round" fill="#fffaf0"/>
+<path d="M44 165L176 56M75 198L204 93M58 82L163 188M95 58L198 155" stroke="#e9dabc" stroke-width="6"/>
+<path d="M315 57L324 25L333 57L324 50Z" fill="#163c40"/>
+<text x="318" y="20">N</text>
+<text x="78" y="30">Centro</text><text x="242" y="106">Getsemaní</text>
+<text x="244" y="269">{t('Bahía','Bay')}</text>
+<text x="20" y="318">{t('Desde Cartagena ↘ por carretera','From Cartagena ↘ by road')}</text>
+<text x="20" y="356">2 · Turbaco</text><text x="20" y="466">5 · San Basilio de Palenque</text>
+{paths.map((line,i)=><g>
+<polyline points={line.map(p=>p.join(',')).join(' ')} fill="none" stroke={routes[i].color} stroke-width="4" stroke-dasharray="7 5"/>
+{line.map(([x,y],j)=><g><circle cx={x} cy={y} r="17" fill={routes[i].color}/><text x={x} y={y+5} text-anchor="middle" fill="white">{i+1}.{j+1}</text></g>)}
+</g>)}
+</svg>
+<figcaption>{t('Ruta.parada · Esquema sin escala. Los tramos de Turbaco y Palenque solo indican orden.','Route.stop · Not to scale. Turbaco and Palenque show sequence only.')}</figcaption>
+</figure>
+<div><h2>{t('Elige tu ruta','Pick your route')}</h2>
+{routes.map((r,i)=><a class="jump" href={'#r'+(i+1)} style={{color:r.color}}>{i+1} · {r.label} <small>{r.time}</small></a>)}
+<p>{t('Los tiempos son márgenes de planificación con pausas. Para encontrar las rampas consulta el','Times are planning estimates with breaks. For ramp access see the')} <a href={home+'visita/ubicacion-mapa/'}>{t('mapa de las murallas','walls map')}</a>.</p></div>
+</div>
+{routes.map((r,i)=><section id={'r'+(i+1)} style={{borderColor:r.color}}>
+<strong style={{color:r.color}}>{i+1} · {r.label} · {r.time}</strong>
+<h2>{r.name}</h2><p>{r.tip}</p>
+<ol>{r.stops.map(([name,url,time,detail],j)=><li><h3>{i+1}.{j+1} · {url?<a href={url}>{name}</a>:name}</h3><b>{time} min</b> · {detail}</li>)}</ol>
+{i===0 && <aside>
+<h3>{t('¿Prefieres un paseo privado?','Prefer a private walk?')}</h3>
+<p>{t('El recorrido personalizable sale de la Torre del Reloj y pasa por estas tres plazas. Pregunta por los baluartes de San Ignacio y San Francisco Javier y confirma el idioma y la duración antes de reservar. Puedes recorrer las zonas públicas gratis por tu cuenta. El servicio de guía es de pago y la entrada al Museo Naval se cobra aparte.','The customisable walk meets at the clock tower and takes in these three squares. Ask about the San Ignacio and San Francisco Javier bastions and confirm language and duration before booking. You can walk the public areas free on your own. The guide charges for the tour and Naval Museum admission costs extra.')}</p>
+<p>{t('Podemos recibir una comisión si reservas a través de este enlace.','We may earn a commission if you book through this link.')}</p>
+<a class="tour" href={walk} rel="sponsored nofollow noopener">{t('Ver el paseo privado por el Centro en Viator','View the private Old Town walk on Viator')}</a>
+</aside>}
+</section>)}
+<section><h2>{t('Antes de salir','Before leaving')}</h2>
+<p>{t('En época seca sal temprano con agua. Tras lluvias fuertes confirma los senderos y evita piedra mojada. Guarda fuera de línea la ruta, el seguro, el contacto del conductor y una copia protegida del pasaporte. Revisa el visado según tu nacionalidad.','In dry weather start early with water. After heavy rain check path access and avoid wet stone. Save the route, insurance, driver contact and a protected passport copy offline. Check visa requirements for your nationality.')}</p>
+<p>{t('Pregunta si aceptan tarjeta y lleva pesos en billetes pequeños. Acuerda el total antes del viaje y revisa la propina voluntaria. Confirma cobertura de datos en las afueras. Enchufes A/B, 110 V. Guarda el teléfono en calles concurridas. Emergencias en Colombia','Check card acceptance and carry small peso notes. Agree on fares first and check for a voluntary tip. Check mobile coverage outside town. Power sockets take A/B plugs at 110 V. Put your phone away in crowds. Colombian emergencies')} <a href="tel:123">123</a>.</p></section>
+<section><h2>{t('Preguntas frecuentes','Frequently asked questions')}</h2>
+{faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}</section>
+<section><h2>{t('Consulta horarios y condiciones','Check hours and conditions')}</h2>
+<ul>{sources.map(([name,url])=><li><a href={url}>{name}</a></li>)}</ul></section>
+</main>
+</BaseLayout>
+<style>
+.atlas{width:min(92%,50rem);margin:auto;padding:2rem 0 4rem;line-height:1.65;color:#193d40;overflow-wrap:anywhere}
+.atlas a{text-decoration:underline;text-underline-offset:.2em}
+nav,.jump{display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+nav,.jump,summary{font-weight:700;padding:.9rem 0}
+h1,h2,h3{line-height:1.15;margin:1rem 0;color:#183a3a}
+h1{font-size:clamp(2.2rem,6vw,4rem)}h2{font-size:1.8rem}h3{font-size:1.25rem}
+.guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:2rem;align-items:center}
+figure{margin:1rem 0}svg{width:100%;font:bold 15px system-ui}figcaption{font-size:.92rem}
+section{border-top:4px solid #99b7af;margin-top:2rem;padding-top:1.4rem;scroll-margin-top:2rem}
+ol{list-style:none;padding:0}li{margin:.7rem 0}summary{cursor:pointer}
+.jump,details{border-bottom:1px solid #c4cdc4}
+.atlas :focus-visible{outline:3px solid #006f87;outline-offset:3px}
+aside{padding:1rem;background:#f8f1da;margin-top:1.5rem}
+.atlas a.tour{display:flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:64px;width:100%;padding:.8rem;background:#103e3b;color:white;text-align:center;font-weight:700;border-radius:.45rem}
+.atlas a.tour:focus-visible{outline:4px solid #863615}
+</style>

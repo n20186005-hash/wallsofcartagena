@@ -13,6 +13,7 @@ const pairs = [
   ['/cookies/', '/en/cookies/'],
   ['/privacidad/', '/en/privacy/'],
   ['/terminos/', '/en/terms/'],
+  ['/cartagena-travel-map/', '/en/cartagena-travel-map/'],
   ...topicPairs,
   ...places.map(p => [placePath(p,'es'), placePath(p,'en')]),
 ];

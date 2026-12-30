@@ -29,7 +29,7 @@ const cookieCopy = lang === 'es'
       <p class="eyebrow">{lang === 'es' ? 'Información del sitio' : 'Website information'}</p>
       <h1>{title}</h1>
       <p>{lead}</p>
-      <p class="last-updated">{lang === 'es' ? 'Última actualización: 22 de octubre de 2026' : 'Last updated: 22 October 2026'}</p>
+      <p class="last-updated">{lang === 'es' ? 'Última actualización: ' + (kind === 'cookies' ? '22 de octubre de 2026' : '30 de diciembre de 2026') : 'Last updated: ' + (kind === 'cookies' ? '22 October 2026' : '30 December 2026')}</p>
     </div>
   </section>
   <article class="legal-content shell">
@@ -39,6 +39,18 @@ const cookieCopy = lang === 'es'
         {section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
       </section>
     ))}
+    {kind === 'privacy' && (
+      <section>
+        <h2>{lang === 'es' ? 'Enlaces de afiliado a Viator' : 'Viator affiliate links'}</h2>
+        <p>{lang === 'es'
+          ? 'Cuando abres un enlace de afiliado, tu navegador envía a Viator los identificadores de socio y campaña incluidos en la dirección. Estos permiten atribuir una reserva a esta guía. Si reservas en Viator, podemos recibir una comisión.'
+          : 'When you open an affiliate link, your browser sends Viator the partner and campaign identifiers in the link. These let Viator attribute a booking to this guide. We may earn a commission if you book on Viator.'}</p>
+        <p>{lang === 'es'
+          ? 'Viator puede recibir tu dirección IP, información del navegador y, según tu configuración, el sitio de procedencia. Puede usar cookies en su sitio. La opción de analíticas de esta guía no controla las cookies de Viator.'
+          : 'Viator may receive your IP address, browser details and, depending on your settings, the referring site. It may use cookies on its own site. This guide’s analytics setting does not control Viator cookies.'}</p>
+        <p><a href="https://www.viator.com/support/privacyPolicy" rel="external">{lang === 'es' ? 'Política de privacidad y cookies de Viator' : 'Viator privacy and cookies statement'}</a></p>
+      </section>
+    )}
     {(kind === 'privacy' || kind === 'cookies') && (
       <section>
         <h2>Cloudflare Web Analytics (RUM)</h2>
